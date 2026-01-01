@@ -1,0 +1,12 @@
+annotated-types==0.7.0
+pydantic==2.12.4
+pydantic_core==2.41.5
+typing-inspection==0.4.2
+typing_extensions==4.15.0
+fastapi==0.120.4
+uvicorn==0.38.0
+pytest==9.0.1
+python-jose==3.5.0
+passlib==1.7.4
+bcrypt==4.0.1
+httpx==0.28.1
